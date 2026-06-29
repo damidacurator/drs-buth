@@ -1,0 +1,320 @@
+/* ============================================================
+   DRS-BUTH Design System — Babcock University Themed
+   ============================================================ */
+
+:root {
+  /* ── Babcock University Brand Colors ── */
+  --bu-maroon: #6b1d2a;
+  --bu-maroon-dark: #4e1420;
+  --bu-maroon-light: #8a2a3a;
+  --bu-maroon-soft: rgba(107, 29, 42, 0.1);
+  --bu-gold: #b49308;
+  --bu-gold-light: #d4b22a;
+  --bu-gold-soft: rgba(180, 147, 8, 0.1);
+  --bu-gold-glow: rgba(180, 147, 8, 0.2);
+
+  /* ── App Colors ── */
+  --bg-primary: #f5f3f0;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f0ece6;
+  --bg-elevated: #faf8f5;
+  --bg-glass: rgba(255, 255, 255, 0.85);
+
+  --accent-primary: var(--bu-maroon);
+  --accent-primary-hover: var(--bu-maroon-light);
+  --accent-primary-glow: rgba(107, 29, 42, 0.15);
+  --accent-primary-soft: var(--bu-maroon-soft);
+  --accent-secondary: var(--bu-gold);
+  --accent-secondary-hover: var(--bu-gold-light);
+  --accent-secondary-glow: var(--bu-gold-glow);
+  --accent-success: #1a7d4b;
+  --accent-success-soft: rgba(26, 125, 75, 0.1);
+  --accent-warning: #c07d10;
+  --accent-warning-soft: rgba(192, 125, 16, 0.1);
+  --accent-danger: #c0392b;
+  --accent-danger-soft: rgba(192, 57, 43, 0.1);
+
+  --text-primary: #2c1810;
+  --text-secondary: #6b5e54;
+  --text-tertiary: #9c8e82;
+  --text-inverse: #ffffff;
+
+  --border-color: #e0d8ce;
+  --border-light: rgba(0, 0, 0, 0.06);
+
+  /* ── Gradients ── */
+  --gradient-primary: linear-gradient(135deg, var(--bu-maroon), var(--bu-maroon-dark));
+  --gradient-gold: linear-gradient(135deg, var(--bu-gold), #c9a71e);
+  --gradient-primary-subtle: linear-gradient(135deg, rgba(107, 29, 42, 0.08), rgba(180, 147, 8, 0.08));
+  --gradient-dark: linear-gradient(180deg, #4e1420 0%, #3a0f18 100%);
+  --gradient-card: linear-gradient(145deg, #ffffff, #faf8f5);
+  --gradient-hero: linear-gradient(135deg, var(--bu-maroon-dark) 0%, var(--bu-maroon) 50%, #82293a 100%);
+
+  /* ── Typography ── */
+  --font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-xs: 0.6875rem;
+  --font-sm: 0.8125rem;
+  --font-base: 0.9375rem;
+  --font-md: 1rem;
+  --font-lg: 1.125rem;
+  --font-xl: 1.3125rem;
+  --font-2xl: 1.625rem;
+  --font-3xl: 2rem;
+  --font-4xl: 2.5rem;
+
+  /* ── Spacing ── */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 0.75rem;
+  --space-lg: 1rem;
+  --space-xl: 1.5rem;
+  --space-2xl: 2rem;
+  --space-3xl: 3rem;
+
+  /* ── Radius ── */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 3px rgba(44, 24, 16, 0.06);
+  --shadow-md: 0 4px 12px rgba(44, 24, 16, 0.08);
+  --shadow-lg: 0 8px 32px rgba(44, 24, 16, 0.1);
+  --shadow-glow-maroon: 0 4px 16px rgba(107, 29, 42, 0.12);
+  --shadow-glow-gold: 0 4px 16px rgba(180, 147, 8, 0.12);
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* ── Layout ── */
+  --sidebar-width: 260px;
+  --sidebar-collapsed: 72px;
+  --header-height: 64px;
+}
+
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-base);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--bu-maroon);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--bu-maroon-light);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: var(--bu-maroon);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* ── Utility Classes ── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--bu-maroon), var(--bu-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.slide-up {
+  animation: slideUp 0.4s ease forwards;
+}
+
+.slide-in-right {
+  animation: slideInRight 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-tertiary) 25%, var(--bg-elevated) 50%, var(--bg-tertiary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--bu-maroon);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
+
+.spinner-lg {
+  width: 40px;
+  height: 40px;
+  border-width: 4px;
+}
+
+/* ── Global loading overlay ── */
+.loading-overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  min-height: 300px;
+  color: var(--text-secondary);
+}
+
+.loading-overlay .spinner {
+  width: 36px;
+  height: 36px;
+}
+
+/* ── Empty state ── */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  padding: var(--space-3xl);
+  color: var(--text-tertiary);
+  text-align: center;
+}
+
+.empty-state svg {
+  width: 64px;
+  height: 64px;
+  opacity: 0.3;
+}
+
+.empty-state h3 {
+  color: var(--text-secondary);
+  font-size: var(--font-lg);
+  font-weight: 600;
+}
+
+.empty-state p {
+  font-size: var(--font-sm);
+  max-width: 300px;
+}
